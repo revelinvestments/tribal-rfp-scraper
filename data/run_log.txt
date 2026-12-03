@@ -1,7 +1,7 @@
-Run at 2026-12-02T08:28:50
+Run at 2026-12-03T13:06:11
 Tribes scraped: 35
-Total solicitations found: 48
-New since last run: 1
+Total solicitations found: 49
+New since last run: 2
 
 Sac & Fox Tribe of the Mississippi in Iowa (Meskwaki): 1 found
 Bay Mills Indian Community: 2 found
@@ -10,20 +10,19 @@ Hannahville Indian Community: 0 found
 Keweenaw Bay Indian Community: 1 found
 Lac Vieux Desert Band of Lake Superior Chippewa Indians: 0 found
 Little River Band of Ottawa Indians: 1 found
-Little Traverse Bay Bands of Odawa Indians: 8 found
+Little Traverse Bay Bands of Odawa Indians: 6 found
 Match-E-Be-Nash-She-Wish Band of Pottawatomi Indians (Gun Lake): 3 found
 Nottawaseppi Huron Band of the Potawatomi: 0 found
 Pokagon Band of Potawatomi Indians: 1 found
 Saginaw Chippewa Indian Tribe of Michigan: 8 found
-Sault Ste. Marie Tribe of Chippewa Indians: 7 found
+Sault Ste. Marie Tribe of Chippewa Indians: 5 found
 Bois Forte Band (Nett Lake) of Minnesota Chippewa Tribe: 1 found
 Fond du Lac Band of Minnesota Chippewa Tribe: JS WARNING - little text returned
 Fond du Lac Band of Minnesota Chippewa Tribe: 0 found
 Grand Portage Band of Minnesota Chippewa Tribe: 2 found
 Leech Lake Band of Ojibwe: 1 found
 Lower Sioux Indian Community in Minnesota: FETCH FAIL - HTTP 404
-Mille Lacs Band of Ojibwe: JS WARNING - little text returned
-Mille Lacs Band of Ojibwe: 0 found
+Mille Lacs Band of Ojibwe: 1 found
 Prairie Island Indian Community: 3 found
 Red Lake Band of Chippewa Indians: 0 found
 Shakopee Mdewakanton Sioux Community: 0 found
@@ -34,8 +33,8 @@ Forest County Potawatomi Community: 0 found
 Ho-Chunk Nation: 1 found
 Lac Courte Oreilles Band of Lake Superior Chippewa: 1 found
 Lac du Flambeau Band of Lake Superior Chippewa: FETCH FAIL - HTTP 404
-Menominee Indian Tribe of Wisconsin: FETCH FAIL - HTTP 522
-Oneida Nation of Wisconsin: FETCH FAIL - HTTP 403
+Menominee Indian Tribe of Wisconsin: 4 found
+Oneida Nation of Wisconsin: FETCH FAIL - HTTP 404
 Red Cliff Band of Lake Superior Chippewa: 0 found
 Sokaogon Chippewa Community (Mole Lake): 0 found
 St. Croix Chippewa Indians of Wisconsin: 0 found
