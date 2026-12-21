@@ -1,7 +1,7 @@
-Run at 2026-12-20T15:58:30
+Run at 2026-12-21T20:04:24
 Tribes scraped: 35
-Total solicitations found: 56
-New since last run: 0
+Total solicitations found: 58
+New since last run: 1
 
 Sac & Fox Tribe of the Mississippi in Iowa (Meskwaki): 1 found
 Bay Mills Indian Community: 3 found
@@ -14,7 +14,7 @@ Little Traverse Bay Bands of Odawa Indians: 7 found
 Match-E-Be-Nash-She-Wish Band of Pottawatomi Indians (Gun Lake): 3 found
 Nottawaseppi Huron Band of the Potawatomi: 0 found
 Pokagon Band of Potawatomi Indians: 2 found
-Saginaw Chippewa Indian Tribe of Michigan: 6 found
+Saginaw Chippewa Indian Tribe of Michigan: 8 found
 Sault Ste. Marie Tribe of Chippewa Indians: 5 found
 Bois Forte Band (Nett Lake) of Minnesota Chippewa Tribe: 1 found
 Fond du Lac Band of Minnesota Chippewa Tribe: JS WARNING - little text returned
