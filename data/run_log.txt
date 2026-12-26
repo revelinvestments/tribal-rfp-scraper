@@ -1,4 +1,4 @@
-Run at 2026-12-25T17:31:14
+Run at 2026-12-26T16:47:32
 Tribes scraped: 35
 Total solicitations found: 57
 New since last run: 0
@@ -34,7 +34,7 @@ Ho-Chunk Nation: 1 found
 Lac Courte Oreilles Band of Lake Superior Chippewa: 2 found
 Lac du Flambeau Band of Lake Superior Chippewa: FETCH FAIL - HTTP 404
 Menominee Indian Tribe of Wisconsin: 4 found
-Oneida Nation of Wisconsin: FETCH FAIL - HTTP 403
+Oneida Nation of Wisconsin: FETCH FAIL - HTTP 404
 Red Cliff Band of Lake Superior Chippewa: 4 found
 Sokaogon Chippewa Community (Mole Lake): 0 found
 St. Croix Chippewa Indians of Wisconsin: 0 found
